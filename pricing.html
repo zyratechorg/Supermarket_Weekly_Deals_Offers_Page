@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loyalty Program Plans | FreshMart Deals</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23198754' class='bi bi-cart-check-fill' viewBox='0 0 16 16'><path d='M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1H.5zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-1.646-7.646-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708z'/></svg>">
+
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-xl bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <i class="bi bi-cart-check-fill me-2"></i>
+                    <span>FreshMart</span>
+                </a>
+                <div class="d-flex align-items-center order-xl-last mx-xl-4 mx-2">
+                    <div class="d-none d-xl-flex align-items-center">
+                        <button class="btn btn-circle me-2 theme-toggle" aria-label="Toggle theme">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                        <button class="btn btn-circle me-2 rtl-toggle" aria-label="Toggle RTL">
+                            <span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
+                        </button>
+                    </div>
+                    <a href="login.html" class="btn btn-outline-primary btn-nav d-none d-xl-inline-block mx-2">Sign In</a>
+                    <a href="weeklyads.html" class="btn btn-primary btn-nav d-none d-xl-inline-block">Weekly Ads</a>
+                    <button class="navbar-toggler ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"><span class="navbar-toggler-icon"></span></button>
+                </div>
+                <div class="offcanvas offcanvas-end" id="offcanvasNavbar">
+                    <div class="offcanvas-header border-bottom">
+                        <h5 class="offcanvas-title">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body">
+
+                        <ul class="navbar-nav justify-content-xl-center flex-xl-grow-1">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+                                <ul class="dropdown-menu border-0 shadow-sm mt-2">
+                                    <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+                                    <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="pricing.html">Loyalty Program</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">Weekly Deals</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="d-xl-none mt-4">
+                            <div class="d-flex justify-content-center align-items-center pb-3 mb-3 border-bottom">
+                                <button class="btn btn-circle me-3 theme-toggle" aria-label="Toggle theme">
+                                    <i class="bi bi-moon-stars-fill"></i>
+                                </button>
+                                <button class="btn btn-circle ms-3 rtl-toggle" aria-label="Toggle RTL">
+                                    <span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
+                                </button>
+                            </div>
+                            <a href="login.html" class="btn btn-outline-primary btn-nav w-100 mb-2">Sign In</a>
+                            <a href="weeklyads.html" class="btn btn-primary btn-nav w-100 mb-2">Weekly Ads</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Loyalty Program Hero -->
+        <section class="pricing-hero position-relative d-flex align-items-center justify-content-center text-center text-white">
+            <div class="pricing-hero-overlay"></div>
+            <div class="container position-relative">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <span class="badge bg-primary text-white px-3 py-2 rounded-pill mb-3">Clear Rates</span>
+                        <h1 class="display-3 fw-bold mb-3">Simple & Transparent Loyalty Program</h1>
+                        <p class="lead mb-0 text-white">No hidden fees. Every plan includes professional setup, safety inspection, and teardown.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loyalty Program Plans Section -->
+        <section class="section-padding pt-5">
+            <div class="container pt-5">
+                <div class="row g-4 justify-content-center align-items-stretch">
+                    <!-- Basic Plan -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 shadow-sm p-4 text-center custom-card mt-5">
+                            <div class="mb-4">
+                                <span class="text-uppercase fw-bold text-muted small" style="letter-spacing: 1px;">Free to Join</span>
+                                <h3 class="fw-bold mt-2">Silver Member</h3>
+                                <div class="py-3">
+                                    <span class="display-4 fw-bold">Free</span>
+                                    <span class="text-muted d-block small">Always Free</span>
+                                </div>
+                            </div>
+                            <hr class="my-4 opacity-10">
+                            <ul class="list-unstyled mb-5 text-start d-inline-block">
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 1 Point Per $1 Spent</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Access to Weekly Digital Coupons</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Birthday Bonus Points</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Digital Receipt Tracking</li>
+                                <li class="mb-3 d-flex align-items-center gap-2 text-muted opacity-50"><i class="bi bi-x-circle fs-5"></i> Priority Checkout Lane</li>
+                                <li class="mb-3 d-flex align-items-center gap-2 text-muted opacity-50"><i class="bi bi-x-circle fs-5"></i> Free Grocery Delivery</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-outline-primary btn-lg w-100 py-3 rounded-3 mt-auto">Join for Free</a>
+                        </div>
+                    </div>
+
+                    <!-- Deluxe Plan (Featured) -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 border-primary border-2 shadow-lg p-4 text-center custom-card position-relative mt-5" style="overflow: visible;">
+                            <div class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-primary px-4 py-2 shadow-sm" style="z-index: 999; margin-top: -5px;">MOST POPULAR</div>
+                            <div class="mb-4">
+                                <span class="text-uppercase fw-bold text-primary small" style="letter-spacing: 1px;">Best Value</span>
+                                <h3 class="fw-bold mt-2">Gold Member</h3>
+                                <div class="py-3">
+                                    <span class="display-4 fw-bold">500</span>
+                                    <span class="text-muted d-block small">Always Free</span>
+                                </div>
+                            </div>
+                            <hr class="my-4 opacity-10">
+                            <ul class="list-unstyled mb-5 text-start d-inline-block">
+                                <li class="mb-3 d-flex align-items-center fw-bold gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 1.5 Points Per $1 Spent</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Access to Weekly Digital Coupons</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 1 Priority Checkout Lane</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Birthday Bonus Points</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Priority Checkout Lane</li>
+                                <li class="mb-3 d-flex align-items-center gap-2 text-muted opacity-50"><i class="bi bi-x-circle fs-5"></i> Free Grocery Delivery</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-primary btn-lg w-100 py-3 rounded-3 mt-auto">View Gold Benefits</a>
+                        </div>
+                    </div>
+
+                    <!-- Mega Plan -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 shadow-sm p-4 text-center custom-card mt-5">
+                            <div class="mb-4">
+                                <span class="text-uppercase fw-bold text-muted small" style="letter-spacing: 1px;">VIP Shopper</span>
+                                <h3 class="fw-bold mt-2">Platinum Member</h3>
+                                <div class="py-3">
+                                    <span class="display-4 fw-bold">1000</span>
+                                    <span class="text-muted d-block small">Always Free</span>
+                                </div>
+                            </div>
+                            <hr class="my-4 opacity-10">
+                            <ul class="list-unstyled mb-5 text-start d-inline-block">
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 1 Giant bargain bin</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 1 Interactive Game</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 2 Priority Checkout Lanes</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> 1 Staff Attendant</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Birthday Bonus Points</li>
+                                <li class="mb-3 d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-primary fs-5"></i> Planning Support</li>
+                            </ul>
+                            <a href="contact.html" class="btn btn-outline-primary btn-lg w-100 py-3 rounded-3 mt-auto">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Included In Every Deal (Unique to Loyalty Program Page) -->
+        <section class="section-padding bg-dark text-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5 mb-5 mb-lg-0 text-center text-lg-start">
+                        <span class="text-primary fw-bold text-uppercase tracking-wider">No Hidden Fees</span>
+                        <h2 class="display-6 fw-bold mb-4 mt-2">What's Included in Your Quote?</h2>
+                        <p class="text-white-50 lead mb-4">We believe in transparent pricing. The price you see is the price you pay for local deals. Every package comes standard with our premium service guarantee.</p>
+                        <a href="contact.html" class="btn btn-outline-light rounded-pill px-4 py-2">Get Your Exact Quote</a>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1">
+                        <div class="row g-4">
+                            <div class="col-sm-6">
+                                <div class="d-flex flex-column flex-lg-row align-items-center align-items-lg-start text-center text-lg-start gap-3">
+                                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-truck text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-bold mb-1">Local Delivery</h5>
+                                        <p class="text-white-50 small">Free within 15 miles of our main hub.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex flex-column flex-lg-row align-items-center align-items-lg-start text-center text-lg-start gap-3">
+                                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-tools text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-bold mb-1">Setup & Teardown</h5>
+                                        <p class="text-white-50 small">Professional anchoring and inflation included.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex flex-column flex-lg-row align-items-center align-items-lg-start text-center text-lg-start gap-3">
+                                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-shield-check text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-bold mb-1">Insurance Coverage</h5>
+                                        <p class="text-white-50 small">Fully insured for commercial and private events.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex flex-column flex-lg-row align-items-center align-items-lg-start text-center text-lg-start gap-3">
+                                    <div class="bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-droplet-half text-primary fs-4"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="fw-bold mb-1">Deep Sanitization</h5>
+                                        <p class="text-white-50 small">Hospital-grade cleaning before every single deal.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price Match Guarantee (Unique Section) -->
+        <section class="section-padding position-relative">
+            <div class="container">
+                <div class="row align-items-center bg-primary rounded-5 overflow-hidden shadow-lg">
+                    <div class="col-lg-6 p-0">
+                        <img src="images/offerpic.jpg" alt="Price Match Guarantee" class="img-fluid h-100 w-100" style="object-fit: cover; min-height: 400px;">
+                    </div>
+                    <div class="col-lg-6 p-5 text-dark text-center text-lg-start">
+                        <span class="badge bg-white text-dark rounded-pill px-3 py-2 mb-3 fw-bold tracking-wider text-uppercase">The FreshMart Promise</span>
+                        <h2 class="display-6 fw-bold mb-4">Our Price Match Guarantee</h2>
+                        <p class="lead mb-4">We are committed to providing the best value in town. If you find a lower price from a licensed and insured local competitor for a comparable grocery, we won't just match it—we'll beat it by 10%.</p>
+                        <div class="d-flex align-items-center justify-content-center justify-content-lg-start">
+                            <i class="bi bi-shield-check display-4 me-3 text-dark"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">Book with Confidence</h5>
+                                <p class="mb-0 small">No hidden fees, no last-minute surprises.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loyalty Program FAQ -->
+        <section class="section-padding bg-body-tertiary">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Frequently Asked Questions</h2>
+                    <p class="text-muted">Everything you need to know about our pricing and policies.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion shadow-sm" id="pricingFAQ">
+                            <!-- FAQ 1 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 overflow-hidden">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button fw-bold bg-white p-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                        How do I sign up for the Loyalty Program?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body bg-white text-muted px-4 pb-4">
+                                        Signing up is easy! Just visit any cashier at our store branches or sign up online via our app to start earning points immediately.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- FAQ 2 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 overflow-hidden">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed fw-bold bg-white p-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                        Can I use digital coupons in-store?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body bg-white text-muted px-4 pb-4">
+                                        Absolutely! Just clip the digital coupons in your FreshMart app and scan your loyalty barcode at checkout to apply all your savings.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- FAQ 3 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 overflow-hidden">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed fw-bold bg-white p-4" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                        Do you offer home delivery?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                    <div class="accordion-body bg-white text-muted px-4 pb-4">
+                                        Yes, we offer home delivery for all online orders. Delivery is free for orders over $50 and typical delivery times are under 2 hours.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center mb-3 text-white" href="#">
+                        <i class="bi bi-cart-check-fill me-2"></i>
+                        <span>FreshMart</span>
+                    </a>
+                    <p class="text-secondary">Providing the freshest groceries, highest quality products, and unbeatable weekly deals for your family.</p>
+                    <div class="d-flex gap-3 fs-5 mt-4">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="services.html">Services</a></li>
+                        <li class="mb-2"><a href="blog.html">Weekly Deals</a></li>
+                        <li class="mb-2"><a href="pricing.html">Loyalty Program</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-4">Support</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a href="#">FAQs</a></li>
+                        <li class="mb-2"><a href="#">Store Policies</a></li>
+                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-white fw-bold mb-4">Newsletter</h6>
+                    <p class="text-secondary">Subscribe for weekly flyers and exclusive digital coupons.</p>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control bg-transparent border-secondary text-white" placeholder="Email address">
+                        <button class="btn btn-primary" type="submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-secondary">&copy; 2026 FreshMart Deals. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="#">Terms</a></li>
+                        <li class="list-inline-item ms-3"><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn"><i class="bi bi-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

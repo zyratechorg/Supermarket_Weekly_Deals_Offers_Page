@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon | FreshMart Deals</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23198754' class='bi bi-cart-check-fill' viewBox='0 0 16 16'><path d='M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1H.5zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-1.646-7.646-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708z'/></svg>">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .hover-primary:hover {
+            color: var(--primary-color) !important;
+        }
+        .transition {
+            transition: var(--transition);
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light-subtle position-relative overflow-hidden">
+    
+    <!-- Abstract Background Elements -->
+    <div class="hero-glow-blob top-0 start-0 translate-middle"></div>
+    <div class="hero-glow-blob bottom-0 end-0 translate-middle" style="background: var(--secondary-color); animation-delay: 2s;"></div>
+    
+    <main class="container d-flex flex-column justify-content-center align-items-center flex-grow-1 position-relative z-1 text-center py-5">
+        
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center mb-5 display-4 fw-bold text-dark text-decoration-none" href="index.html" style="font-size: 2.5rem;">
+            <i class="bi bi-cart-check-fill text-primary me-3"></i>
+            <span>FreshMart</span>
+        </a>
+
+        <!-- Main Content -->
+        <span class="badge bg-primary text-white px-3 py-2 rounded-pill mb-4 animate-fade-up">Get Ready For Fun</span>
+        <h1 class="display-2 fw-800 mb-4 animate-fade-up delay-1 text-dark">Something Awesome Is <span class="text-primary position-relative">Coming Soon</span></h1>
+        
+        <p class="lead text-muted mb-5 animate-fade-up delay-2 mx-auto" style="max-width: 650px;">
+            We're currently working hard behind the scenes to build a brand new experience for you. FreshMart Deals is upgrading our fleet and website to bring the ultimate supermarket experience straight to your backyard.
+        </p>
+
+        <!-- Notify Me Form -->
+        <div class="card bg-body border-0 shadow-lg p-2 rounded-pill mb-5 animate-fade-up delay-3 mx-auto w-100" style="max-width: 500px;">
+            <form class="d-flex align-items-center">
+                <i class="bi bi-envelope text-muted ms-3 fs-5"></i>
+                <input type="email" class="form-control border-0 bg-transparent shadow-none px-3" placeholder="Enter your email to get notified" required>
+                <button type="button" class="btn btn-primary rounded-pill px-4 py-2 fw-bold" onclick="alert('Thanks for subscribing! We will let you know when we launch.')">Notify Me</button>
+            </form>
+        </div>
+
+        <!-- Social Links -->
+        <div class="d-flex gap-4 fs-4 animate-fade-up delay-3 mt-2">
+            <a href="#" class="text-secondary hover-primary transition"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-secondary hover-primary transition"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-secondary hover-primary transition"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-secondary hover-primary transition"><i class="bi bi-youtube"></i></a>
+        </div>
+        
+    </main>
+
+   
+
+    <!-- Bootstrap JS & Main JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Category Deals | FreshMart</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23198754' class='bi bi-cart-check-fill' viewBox='0 0 16 16'><path d='M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1H.5zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-1.646-7.646-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708z'/></svg>">
+
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-xl bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <i class="bi bi-cart-check-fill me-2"></i>
+                    <span>FreshMart</span>
+                </a>
+                <div class="d-flex align-items-center order-xl-last mx-xl-4 mx-2">
+                    <div class="d-none d-xl-flex align-items-center">
+                        <button class="btn btn-circle me-2 theme-toggle" aria-label="Toggle theme">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                        <button class="btn btn-circle me-2 rtl-toggle" aria-label="Toggle RTL">
+                            <span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
+                        </button>
+                    </div>
+                    <a href="login.html" class="btn btn-outline-primary btn-nav d-none d-xl-inline-block mx-2">Sign In</a>
+                    <a href="weeklyads.html" class="btn btn-primary btn-nav d-none d-xl-inline-block">Weekly Ads</a>
+                    <button class="navbar-toggler ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"><span class="navbar-toggler-icon"></span></button>
+                </div>
+                <div class="offcanvas offcanvas-end" id="offcanvasNavbar">
+                    <div class="offcanvas-header border-bottom">
+                        <h5 class="offcanvas-title">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                    </div>
+                    <div class="offcanvas-body">
+
+                        <ul class="navbar-nav justify-content-xl-center flex-xl-grow-1">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle d-inline-flex align-items-center gap-1" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+                                <ul class="dropdown-menu border-0 shadow-sm mt-2">
+                                    <li><a class="dropdown-item" href="index.html">Home 1</a></li>
+                                    <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                            <li class="nav-item"><a class="nav-link" href="pricing.html">Loyalty Program</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="blog.html">Weekly Deals</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="d-xl-none mt-4">
+                            <div class="d-flex justify-content-center align-items-center pb-3 mb-3 border-bottom">
+                                <button class="btn btn-circle me-3 theme-toggle" aria-label="Toggle theme">
+                                    <i class="bi bi-moon-stars-fill"></i>
+                                </button>
+                                <button class="btn btn-circle ms-3 rtl-toggle" aria-label="Toggle RTL">
+                                    <span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
+                                </button>
+                            </div>
+                            <a href="login.html" class="btn btn-outline-primary btn-nav w-100 mb-2">Sign In</a>
+                            <a href="weeklyads.html" class="btn btn-primary btn-nav w-100 mb-2">Weekly Ads</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+        <main>
+        <!-- Weekly Deals Hero Section -->
+        <section class="blog-hero position-relative d-flex align-items-center justify-content-center text-center text-white">
+            <div class="blog-hero-overlay"></div>
+            <div class="container position-relative">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <span class="badge bg-danger text-white px-3 py-2 rounded-pill mb-3 text-uppercase fw-bold"><i class="bi bi-tag-fill me-1"></i> Valid Aug 10 - Aug 17</span>
+                        <h1 class="display-3 fw-bold mb-3">Weekly Category Deals</h1>
+                        <p class="lead mb-0 text-white">Explore our best offer-led deals across all categories. Clip digital coupons and save big this week!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Sidebar Filters -->
+                    <div class="col-lg-3 order-1 order-lg-1">
+                        <div class="sticky-top" style="top: 100px;">
+                            <div class="card border border-secondary-subtle bg-body shadow-sm p-4 mb-4 rounded-4">
+                                <h5 class="fw-bold mb-3"><i class="bi bi-search me-2"></i>Search Deals</h5>
+                                <div class="input-group">
+                                    <input type="text" class="form-control bg-light border-0" placeholder="e.g., Avocado...">
+                                    <button class="btn btn-primary"><i class="bi bi-search"></i></button>
+                                </div>
+                            </div>
+                            <div class="card border border-secondary-subtle bg-body shadow-sm p-4 mb-4 rounded-4">
+                                <h5 class="fw-bold mb-3"><i class="bi bi-grid me-2"></i>Categories</h5>
+                                <ul class="list-unstyled mb-0 deals-sidebar">
+                                    <li class="mb-2"><a href="#" class="text-decoration-none text-dark fw-bold d-flex justify-content-between align-items-center bg-light p-2 rounded">Fresh Produce <span class="badge bg-primary rounded-pill">12</span></a></li>
+                                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted d-flex justify-content-between align-items-center p-2 hover-bg-light rounded">Meat & Seafood <span class="badge bg-secondary rounded-pill">8</span></a></li>
+                                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted d-flex justify-content-between align-items-center p-2 hover-bg-light rounded">Dairy & Eggs <span class="badge bg-secondary rounded-pill">15</span></a></li>
+                                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted d-flex justify-content-between align-items-center p-2 hover-bg-light rounded">Bakery & Deli <span class="badge bg-secondary rounded-pill">5</span></a></li>
+                                    <li><a href="#" class="text-decoration-none text-muted d-flex justify-content-between align-items-center p-2 hover-bg-light rounded">Pantry Staples <span class="badge bg-secondary rounded-pill">24</span></a></li>
+                                </ul>
+                            </div>
+                            
+                            <!-- Newsletter Signup for Weekly Offers (Requirement) -->
+                            <div class="card border-0 shadow-sm p-4 bg-primary text-white mb-4 rounded-4 position-relative overflow-hidden">
+                                <i class="bi bi-envelope-paper-heart position-absolute opacity-10" style="font-size: 8rem; right: -20px; bottom: -20px;"></i>
+                                <h5 class="fw-bold mb-3 position-relative z-1">Weekly Offers Alert</h5>
+                                <p class="small position-relative z-1">Sign up to receive the weekly flyer and exclusive digital coupons straight to your inbox.</p>
+                                <form class="position-relative z-1">
+                                    <input type="email" class="form-control mb-2 border-0" placeholder="Email address">
+                                    <button class="btn btn-dark w-100 fw-bold">Sign Up Now</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Deals Grid -->
+                    <div class="col-lg-9 order-2 order-lg-2">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h3 class="fw-bold mb-0">Fresh Produce Deals</h3>
+                            <select class="form-select w-auto border-secondary-subtle shadow-sm rounded-pill px-4">
+                                <option>Sort by: Featured</option>
+                                <option>Price: Low to High</option>
+                                <option>Biggest Discount</option>
+                            </select>
+                        </div>
+
+                        <div class="row g-4">
+                            <!-- Deal 1 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/organic_produce.png" class="card-img-top" alt="Produce" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-danger text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">-30% WITH CARD</span>
+                                        <span class="position-absolute bottom-0 start-0 bg-success text-white px-2 py-1 small fw-bold m-2 rounded"><i class="bi bi-check-circle me-1"></i>Organic</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Organic Hass Avocados</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$2.99/ea</span>
+                                            <span class="fs-4 fw-bold text-danger">$1.99/ea</span>
+                                        </div>
+                                        <p class="text-muted small">Fresh, creamy avocados perfect for guacamole. Sourced from local farms.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+                            
+                            <!-- Deal 2 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/premium_meat.png" class="card-img-top" alt="Meat" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-warning text-dark px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">BOGO FREE</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">USDA Prime Ribeye Steak</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$18.99/lb</span>
+                                            <span class="fs-4 fw-bold text-danger">$14.99/lb</span>
+                                        </div>
+                                        <p class="text-muted small">Premium, thick-cut ribeye steaks. Perfect for weekend grilling.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 3 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/fresh_bakery.png" class="card-img-top" alt="Bakery" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-danger text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">2 FOR $5</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Artisan Sourdough Loaf</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$4.49/ea</span>
+                                            <span class="fs-4 fw-bold text-danger">$2.50/ea</span>
+                                        </div>
+                                        <p class="text-muted small">Baked fresh daily in-store. Crispy crust with a soft, chewy interior.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 4 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/recipe_salad.png" class="card-img-top" alt="Salad" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-primary text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">LOYALTY Exclusive</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Pre-Washed Salad Mixes</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$3.99/ea</span>
+                                            <span class="fs-4 fw-bold text-danger">$1.99/ea</span>
+                                        </div>
+                                        <p class="text-muted small">Mix and match spring mix, spinach, and arugula. Huge savings for members.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 5 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/Farm Fresh Whole Milk.jpg" class="card-img-top" alt="Milk" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-success text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">FRESH DAILY</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Farm Fresh Whole Milk</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$3.49/gal</span>
+                                            <span class="fs-4 fw-bold text-danger">$1.99/gal</span>
+                                        </div>
+                                        <p class="text-muted small">Locally sourced, rich and creamy whole milk. No artificial hormones.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 6 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/recipe_smoothie.png" class="card-img-top" alt="Smoothie" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-primary text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">DIGITAL DEAL</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Frozen Mixed Berries</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$6.99/ea</span>
+                                            <span class="fs-4 fw-bold text-danger">$4.99/ea</span>
+                                        </div>
+                                        <p class="text-muted small">Perfect for your morning smoothies. Packed with antioxidants.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 7 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/recipe_pasta.png" class="card-img-top" alt="Pasta" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-warning text-dark px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">BOGO FREE</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Imported Italian Pasta</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$2.99/ea</span>
+                                            <span class="fs-4 fw-bold text-danger">$1.50/ea</span>
+                                        </div>
+                                        <p class="text-muted small">Authentic Italian bronze-die pasta. Available in Penne, Fusilli, and Spaghetti.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 8 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/recipe_steak.png" class="card-img-top" alt="Steak" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-danger text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">WEEKEND SPECIAL</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Choice Sirloin Steaks</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$12.99/lb</span>
+                                            <span class="fs-4 fw-bold text-danger">$8.99/lb</span>
+                                        </div>
+                                        <p class="text-muted small">Tender and flavorful sirloin cuts, perfectly portioned for family dinners.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Deal 9 -->
+                            <div class="col-md-6 col-xl-4">
+                                <article class="card h-100 border border-secondary-subtle bg-body shadow-sm hover-zoom-card rounded-4 overflow-hidden">
+                                    <div class="position-relative">
+                                        <img src="images/Organic Hass Avocados.jpg" class="card-img-top" alt="Avocados" style="height: 220px; object-fit: cover;">
+                                        <span class="position-absolute top-0 end-0 bg-success text-white px-3 py-1 fw-bold rounded-start-pill mt-3 shadow-sm">ORGANIC</span>
+                                    </div>
+                                    <div class="card-body text-center d-flex flex-column p-4">
+                                        <h5 class="fw-bold mb-1">Jumbo Hass Avocados</h5>
+                                        <div class="mb-3">
+                                            <span class="text-decoration-line-through text-muted small me-2">$4.99/bag</span>
+                                            <span class="fs-4 fw-bold text-danger">$3.49/bag</span>
+                                        </div>
+                                        <p class="text-muted small">4-count bag of large, ripe organic avocados. A must-have superfood.</p>
+                                        <button class="btn btn-outline-primary fw-bold mt-auto w-100 rounded-pill"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        
+                        <!-- Pagination -->
+                        <nav class="mt-5 pt-3 border-top">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item disabled"><a class="page-link rounded-start-pill px-4" href="#">Previous</a></li>
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                <li class="page-item"><a class="page-link rounded-end-pill px-4" href="#">Next</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Meal Inspiration Section -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0 slide-in-left">
+                        <div class="position-relative hover-zoom-card">
+                            <img src="images/recipe_steak.png" alt="Steak Dinner" class="img-fluid rounded-4 shadow-lg w-100" style="object-fit: cover; height: 400px;">
+                            <div class="position-absolute bottom-0 start-0 m-3 bg-white p-3 rounded-4 shadow text-dark">
+                                <h6 class="fw-bold mb-1"><i class="bi bi-clock text-primary me-2"></i>30 Mins</h6>
+                                <small class="text-muted">Prep & Cook Time</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 ps-lg-5 slide-in-right">
+                        <span class="badge bg-danger text-white px-3 py-2 rounded-pill mb-3 fs-6">Recipe of the Week</span>
+                        <h2 class="display-6 fw-bold text-dark mb-3">Steak Night, Done Right.</h2>
+                        <p class="lead text-muted mb-4">Make an unforgettable weekend dinner using our Weekly Deals. Pair our Choice Sirloin Steaks with a fresh avocado side salad.</p>
+                        
+                        <h5 class="fw-bold text-dark mb-3">On-Sale Ingredients:</h5>
+                        <ul class="list-unstyled mb-4 text-muted">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Choice Sirloin Steaks (Save $4/lb)</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Jumbo Hass Avocados (Save $1.50)</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Artisan Sourdough Loaf (2 for $5)</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary btn-lg rounded-pill fw-bold hover-zoom-card"><i class="bi bi-cart-plus me-2"></i>Add Ingredients to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Loyalty Promo Section -->
+        <section class="section-padding bg-dark text-white text-center position-relative overflow-hidden">
+            <!-- Decorative glowing blobs -->
+            <div class="hero-glow-blob" style="top: -20%; left: -10%; background-color: var(--primary-color); opacity: 0.3;"></div>
+            <div class="hero-glow-blob" style="bottom: -20%; right: -10%; background-color: var(--secondary-color); opacity: 0.2; animation-delay: 2s;"></div>
+            
+            <div class="container position-relative z-1">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3 fs-6 shadow-sm">Maximize Your Savings</span>
+                        <h2 class="display-5 fw-bold mb-4">Join FreshMart Rewards</h2>
+                        <p class="lead text-white-50 mb-5">Why stop at weekly deals? FreshMart Rewards members get an extra 10% off all organic produce, exclusive digital coupons, and earn points on every purchase.</p>
+                        <div class="d-flex flex-wrap justify-content-center gap-3">
+                            <a href="pricing.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold shadow hover-zoom-card">Join for Free</a>
+                            <a href="pricing.html" class="btn btn-outline-light btn-lg px-4 py-3 rounded-pill fw-bold hover-zoom-card">View Benefits</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center mb-3 text-white" href="#">
+                        <i class="bi bi-cart-check-fill me-2"></i>
+                        <span>FreshMart</span>
+                    </a>
+                    <p class="text-secondary">Providing the freshest groceries, highest quality products, and unbeatable weekly deals for your family.</p>
+                    <div class="d-flex gap-3 fs-5 mt-4">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="services.html">Services</a></li>
+                        <li class="mb-2"><a href="blog.html">Weekly Deals</a></li>
+                        <li class="mb-2"><a href="pricing.html">Loyalty Program</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-white fw-bold mb-4">Support</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a href="#">FAQs</a></li>
+                        <li class="mb-2"><a href="#">Store Policies</a></li>
+                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-white fw-bold mb-4">Newsletter</h6>
+                    <p class="text-secondary">Subscribe for weekly flyers and exclusive digital coupons.</p>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control bg-transparent border-secondary text-white" placeholder="Email address">
+                        <button class="btn btn-primary" type="submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-secondary">&copy; 2026 FreshMart Deals. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="#">Terms</a></li>
+                        <li class="list-inline-item ms-3"><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn"><i class="bi bi-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
