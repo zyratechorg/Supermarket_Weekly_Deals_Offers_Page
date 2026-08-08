@@ -52,6 +52,26 @@ body {
     background-color: rgba(34, 197, 94, 0.15) !important;
 }
 
+/* Custom Accordion Styling for FAQ */
+.custom-faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--bs-primary) !important;
+    background-color: rgba(25, 135, 84, 0.05) !important;
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+}
+
+.custom-faq-accordion .accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25) !important;
+}
+
+[data-bs-theme="dark"] .custom-faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--bs-primary) !important;
+    background-color: rgba(25, 135, 84, 0.15) !important;
+}
+
+[data-bs-theme="dark"] .custom-faq-accordion .accordion-button::after {
+    filter: invert(1);
+}
+
 /* Dark Mode Global Fixes for Hardcoded Classes */
 [data-bs-theme="dark"] .bg-white,
 [data-bs-theme="dark"] .bg-light,
@@ -645,7 +665,7 @@ h2:not(.accordion-header) {
 }
 
 .category-img-wrapper {
-    height: 250px;
+    height: 100%;
     overflow: hidden;
     position: relative;
 }
@@ -1315,4 +1335,25 @@ footer .form-control:focus {
         display: block;
         margin-top: 0;
     }
+}
+
+
+/* Custom Accordion Styling for FAQ */
+.custom-faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--bs-primary) !important;
+    background-color: rgba(25, 135, 84, 0.05) !important;
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+}
+
+.custom-faq-accordion .accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25) !important;
+}
+
+[data-bs-theme="dark"] .custom-faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--bs-primary) !important;
+    background-color: rgba(25, 135, 84, 0.15) !important;
+}
+
+[data-bs-theme="dark"] .custom-faq-accordion .accordion-button::after {
+    filter: invert(1);
 }

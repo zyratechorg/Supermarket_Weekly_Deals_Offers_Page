@@ -82,11 +82,10 @@
 
     <main>
         <!-- Locations Hero Section -->
-        <section class="contact-hero position-relative d-flex align-items-center justify-content-center text-center text-white">
-            <div class="contact-hero-overlay"></div>
-            <div class="container position-relative">
+        <section class="position-relative d-flex align-items-center justify-content-center text-center text-white" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/contact_hero_bg.png'); background-size: cover; background-position: center; min-height: 50vh;">
+            <div class="container position-relative z-1 py-5">
                 <div class="row justify-content-center">
-                    <div class="col-lg-8">
+                    <div class="col-lg-8 py-5">
                         <span class="badge bg-primary text-white px-3 py-2 rounded-pill mb-3">Get In Touch</span>
                         <h1 class="display-3 fw-bold mb-3">Store Locations & Contact</h1>
                         <p class="lead mb-0 text-white">Have questions or need to find a store? Our customer service team is here to help.</p>
@@ -184,6 +183,87 @@
                         loading="lazy" 
                         referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section-padding bg-light-subtle">
+            <div class="container">
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <span class="badge bg-primary text-white px-3 py-2 rounded-pill mb-3">Answers</span>
+                        <h2 class="fw-bold display-6 mb-3">Frequently Asked Questions</h2>
+                        <p class="lead text-muted">Find quick answers to common questions about our store, weekly deals, and loyalty program.</p>
+                    </div>
+                </div>
+                
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion custom-faq-accordion" id="faqAccordion">
+                            
+                            <!-- FAQ Item 1 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm overflow-hidden">
+                                <h2 class="accordion-header" id="faqHeadingOne">
+                                    <button class="accordion-button collapsed fw-bold px-4 py-3 bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="false" aria-controls="faqCollapseOne">
+                                        <i class="bi bi-question-circle text-primary me-3 fs-5"></i>
+                                        How do I access the Weekly Ads online?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapseOne" class="accordion-collapse collapse" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body px-4 pb-4 pt-2 bg-white text-muted">
+                                        You can view our latest weekly deals by clicking on the "Weekly Ads" button in the top navigation bar. We update our digital flyer every Wednesday morning with new discounts on fresh produce, meats, and pantry essentials.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- FAQ Item 2 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm overflow-hidden">
+                                <h2 class="accordion-header" id="faqHeadingTwo">
+                                    <button class="accordion-button collapsed fw-bold px-4 py-3 bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                                        <i class="bi bi-person-badge text-primary me-3 fs-5"></i>
+                                        How does the Loyalty Program work?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body px-4 pb-4 pt-2 bg-white text-muted">
+                                        Our Loyalty Program allows you to earn 1 point for every $1 spent in-store or online. Once you reach 100 points, you receive a $5 digital coupon automatically applied to your account. You can sign up for free at any customer service desk or right here on our website.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- FAQ Item 3 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm overflow-hidden">
+                                <h2 class="accordion-header" id="faqHeadingThree">
+                                    <button class="accordion-button collapsed fw-bold px-4 py-3 bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                                        <i class="bi bi-truck text-primary me-3 fs-5"></i>
+                                        Do you offer same-day grocery delivery?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body px-4 pb-4 pt-2 bg-white text-muted">
+                                        Yes! We offer same-day delivery for orders placed before 2:00 PM. Delivery fees vary based on your location and the size of your order, but delivery is completely free for all orders over $75.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- FAQ Item 4 -->
+                            <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm overflow-hidden">
+                                <h2 class="accordion-header" id="faqHeadingFour">
+                                    <button class="accordion-button collapsed fw-bold px-4 py-3 bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                                        <i class="bi bi-arrow-return-left text-primary me-3 fs-5"></i>
+                                        What is your return policy for fresh produce?
+                                    </button>
+                                </h2>
+                                <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body px-4 pb-4 pt-2 bg-white text-muted">
+                                        We have a 100% Freshness Guarantee. If you are ever unsatisfied with the quality of our fresh produce, meat, or bakery items, simply bring your receipt to the store within 7 days for a full refund or exchange—no questions asked.
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
