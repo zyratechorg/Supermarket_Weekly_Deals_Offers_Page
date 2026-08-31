@@ -169,15 +169,6 @@ h2:not(.accordion-header) {
     transition: var(--transition);
 }
 
-[data-bs-theme="dark"] .btn-primary.btn-nav {
-    color: #fff !important;
-}
-
-[data-bs-theme="dark"] .btn-primary.btn-nav:hover {
-    background-color: #fff;
-    border-color: #fff;
-    color: #000 !important;
-}
 
 /* Custom Animations */
 @keyframes float {
