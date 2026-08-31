@@ -1,205 +1,238 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SuperMarket | Weekly Deals & Fresh Groceries</title>
-    <meta name="description" content="Discover the best weekly deals and offers on fresh groceries, dairy, bakery, and daily essentials at SuperMarket.">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23198754' class='bi bi-cart-check-fill' viewBox='0 0 16 16'><path d='M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1H.5zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-1.646-7.646-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708z'/></svg>">
 
-    
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Animate.css -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
+<html data-bs-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SuperMarket | Weekly Deals &amp; Fresh Groceries</title>
+<meta content="Discover the best weekly deals and offers on fresh groceries, dairy, bakery, and daily essentials at SuperMarket." name="description"/>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23198754' class='bi bi-cart-check-fill' viewBox='0 0 16 16'&gt;&lt;path d='M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1H.5zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-1.646-7.646-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L8 8.293l2.646-2.647a.5.5 0 0 1 .708.708z'/&gt;&lt;/svg&gt;" rel="icon" type="image/svg+xml"/>
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Animate.css -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet"/>
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Custom CSS -->
+<link href="assets/css/style.css" rel="stylesheet"/>
 </head>
 <body>
-
-    <!-- Header -->
-    <header class="fixed-top">
-        <nav class="navbar navbar-expand-xl bg-body-tertiary">
-            <div class="container">
-                <a class="navbar-brand d-flex align-items-center" href="index.html">
-                    <i class="bi bi-cart-check-fill me-2"></i>
-                    <span>FreshMart</span>
-                </a>
-                
-                <div class="d-flex align-items-center order-xl-last mx-xl-4 mx-2">
-                    <div class="d-none d-xl-flex align-items-center">
-                        <button class="btn btn-circle me-2 theme-toggle" aria-label="Toggle theme">
-                            <i class="bi bi-moon-stars-fill"></i>
-                        </button>
-                        <button class="btn btn-circle me-2 rtl-toggle" aria-label="Toggle RTL">
-                            <span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
-                        </button>
-                    </div>
-                    <a href="login.html" class="btn btn-outline-primary btn-nav d-none d-xl-inline-block mx-2">Sign In</a>
-                    <a href="weeklyads.html" class="btn btn-primary btn-nav d-none d-xl-inline-block">Weekly Ads</a>
-                    <button class="navbar-toggler ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                </div>
-
-                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar">
-                    <div class="offcanvas-header border-bottom">
-                        <h5 class="offcanvas-title">Menu</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
-                    </div>
-                    <div class="offcanvas-body">
-
-                        <ul class="navbar-nav justify-content-xl-center flex-xl-grow-1">
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle active d-inline-flex align-items-center gap-1" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
-                                <ul class="dropdown-menu border-0 shadow-sm mt-2">
-                                    <li><a class="dropdown-item active" href="index.html">Home 1</a></li>
-                                    <li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
-                                </ul>
-                            </li>
-                            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-                            <li class="nav-item"><a class="nav-link" href="pricing.html">Loyalty Program</a></li>
-                            <li class="nav-item"><a class="nav-link" href="blog.html">Weekly Deals</a></li>
-                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        </ul>
-                        <div class="d-xl-none mt-4">
-                            <div class="d-flex justify-content-center align-items-center pb-3 mb-3 border-bottom">
-                                <button class="btn btn-circle me-3 theme-toggle" aria-label="Toggle theme">
-                                    <i class="bi bi-moon-stars-fill"></i>
-                                </button>
-                                <button class="btn btn-circle ms-3 rtl-toggle" aria-label="Toggle RTL">
-                                    <span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
-                                </button>
-                            </div>
-                            <a href="login.html" class="btn btn-outline-primary btn-nav w-100 mb-2">Sign In</a>
-                            <a href="weeklyads.html" class="btn btn-primary btn-nav w-100 mb-2">Weekly Ads</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section class="hero-section hero-home-1 text-center d-flex align-items-center" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/supermarket_620380f7.jpg'); background-size: cover; background-position: center; min-height: 100vh; padding-top: 80px;">
-            <div class="container pt-5 pt-lg-0 mt-5 mt-lg-0">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <span class="badge bg-tertiary text-dark px-3 py-2 rounded-pill mb-4">Fresh Savings Weekly</span>
-                        <h1 class="hero-title fw-800 mb-4 text-white">Supermarket Weekly Deals & <br><span class="text-tertiary">Fresh Offers</span></h1>
-                        <p class="lead text-white mb-5 mx-auto" style="max-width: 800px;">Your one-stop shop for fresh produce, daily essentials, and unbeatable weekly discounts. Quality groceries at prices your family will love.</p>
-                        <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
-                            <a href="#catalog" class="btn btn-primary btn-lg px-sm-5" style="min-width: 240px;">Shop Weekly Deals</a>
-                            <a href="#booking" class="btn btn-tertiary btn-lg px-sm-5" style="min-width: 240px;">View Store Flyer</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- product Catalog -->
-                <section id="catalog" class="section-padding bg-light-subtle">
-            <div class="container">
-                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-5">
-                    <div class="text-center text-md-start mb-3 mb-md-0">
-                        <h2 class="fw-bold display-6">This Week's Top Deals</h2>
-                        <p class="text-muted mb-0">Clip digital coupons and save instantly at checkout.</p>
-                    </div>
-                    <a href="services.html" class="btn btn-outline-primary rounded-pill px-4 fw-bold">View All Weekly Ads <i class="bi bi-arrow-right ms-2"></i></a>
-                </div>
-                
-                <!-- Filter/Categories Nav -->
-                <ul class="nav nav-pills justify-content-center justify-content-md-start mb-4 gap-2 pb-2" style="overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch;">
-                    <li class="nav-item"><a class="nav-link active rounded-pill px-4" href="#">All Deals</a></li>
-                    <li class="nav-item"><a class="nav-link bg-white border border-secondary-subtle rounded-pill px-4 text-dark" href="#">Fresh Produce</a></li>
-                    <li class="nav-item"><a class="nav-link bg-white border border-secondary-subtle rounded-pill px-4 text-dark" href="#">Meat & Seafood</a></li>
-                    <li class="nav-item"><a class="nav-link bg-white border border-secondary-subtle rounded-pill px-4 text-dark" href="#">Dairy</a></li>
-                    <li class="nav-item"><a class="nav-link bg-white border border-secondary-subtle rounded-pill px-4 text-dark" href="#">Pantry</a></li>
-                </ul>
-
-                <!-- Product Grid -->
-                <div class="row g-4 justify-content-center">
-                    <!-- Product 1 -->
-                    <div class="col-xl-3 col-lg-4 col-sm-6">
-                        <div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">-40% WITH CARD</span>
-                            <img src="images/Organic Hass Avocados.jpg" alt="Organic Avocados" class="card-img-top rounded-top-4" style="height: 200px; object-fit: cover;">
-                            <div class="card-body p-4 d-flex flex-column">
-                                <div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Produce</div>
-                                <h5 class="fw-bold mb-1">Organic Hass Avocados</h5>
-                                <p class="text-muted small mb-3">Locally sourced, medium size.</p>
-                                <div class="d-flex align-items-end gap-2 mb-4">
-                                    <span class="fs-2 fw-bold text-danger" style="line-height: 1;">$0.99</span>
-                                    <span class="text-muted text-decoration-line-through mb-1">$1.69 /ea</span>
-                                </div>
-                                <button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Product 2 -->
-                    <div class="col-xl-3 col-lg-4 col-sm-6">
-                        <div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
-                            <span class="badge bg-danger position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">BOGO FREE</span>
-                            <img src="images/USDA Choice Ribeye.jpg" alt="USDA Choice Steak" class="card-img-top rounded-top-4" style="height: 200px; object-fit: cover;">
-                            <div class="card-body p-4 d-flex flex-column">
-                                <div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Meat</div>
-                                <h5 class="fw-bold mb-1">USDA Choice Ribeye</h5>
-                                <p class="text-muted small mb-3">Premium cut, bone-in steak.</p>
-                                <div class="d-flex align-items-end gap-2 mb-4">
-                                    <span class="fs-2 fw-bold text-danger" style="line-height: 1;">$9.99</span>
-                                    <span class="text-muted fw-semibold mb-1">/ lb</span>
-                                </div>
-                                <button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Product 3 -->
-                    <div class="col-xl-3 col-lg-4 col-sm-6">
-                        <div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
-                            <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">LIMIT 2</span>
-                            <img src="images/Farm Fresh Whole Milk.jpg" alt="Farm Fresh Milk" class="card-img-top rounded-top-4" style="height: 200px; object-fit: cover;">
-                            <div class="card-body p-4 d-flex flex-column">
-                                <div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Dairy</div>
-                                <h5 class="fw-bold mb-1">Farm Fresh Whole Milk</h5>
-                                <p class="text-muted small mb-3">1 Gallon, Vitamin D added.</p>
-                                <div class="d-flex align-items-end gap-2 mb-4">
-                                    <span class="fs-2 fw-bold text-danger" style="line-height: 1;">$2.49</span>
-                                    <span class="text-muted text-decoration-line-through mb-1">$3.99 /ea</span>
-                                </div>
-                                <button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Product 4 -->
-                    <div class="col-xl-3 col-lg-4 col-sm-6 d-xl-block d-none">
-                        <div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
-                            <span class="badge bg-success position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">LOCAL</span>
-                            <img src="images/Artisan Sourdough Loaf.jpg" alt="Artisan Bread" class="card-img-top rounded-top-4" style="height: 200px; object-fit: cover;">
-                            <div class="card-body p-4 d-flex flex-column">
-                                <div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Bakery</div>
-                                <h5 class="fw-bold mb-1">Artisan Sourdough Loaf</h5>
-                                <p class="text-muted small mb-3">Baked fresh daily in-store.</p>
-                                <div class="d-flex align-items-end gap-2 mb-4">
-                                    <span class="fs-2 fw-bold text-danger" style="line-height: 1;">$3.99</span>
-                                    <span class="text-muted text-decoration-line-through mb-1">$5.49 /ea</span>
-                                </div>
-                                <button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Custom Animations -->
-        <style>
+<!-- Header -->
+<header class="fixed-top">
+<nav class="navbar navbar-expand-xl bg-light">
+<div class="container">
+<a class="navbar-brand d-flex align-items-center" href="index.html">
+<i class="bi bi-cart-check-fill me-2"></i>
+<span>FreshMart</span>
+</a>
+<div class="d-flex align-items-center order-xl-last mx-xl-4 mx-2">
+<div class="d-none d-xl-flex align-items-center">
+<button aria-label="Toggle theme" class="btn btn-circle me-2 theme-toggle">
+<i class="bi bi-moon-stars-fill"></i>
+</button>
+<button aria-label="Toggle RTL" class="btn btn-circle me-2 rtl-toggle">
+<span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
+</button>
+</div>
+<a class="btn btn-outline-primary btn-nav d-none d-xl-inline-block mx-2" href="login.html">Sign In</a>
+<a class="btn btn-primary btn-nav d-none d-xl-inline-block" href="weeklyads.html">Weekly Ads</a>
+<button class="navbar-toggler ms-2" data-bs-target="#offcanvasNavbar" data-bs-toggle="offcanvas" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+</div>
+<div class="offcanvas offcanvas-end" id="offcanvasNavbar" tabindex="-1">
+<div class="offcanvas-header border-bottom">
+<h5 class="offcanvas-title">Menu</h5>
+<button class="btn-close" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<ul class="navbar-nav justify-content-xl-center flex-xl-grow-1">
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle active d-inline-flex align-items-center gap-1" data-bs-toggle="dropdown" href="#" role="button">Home</a>
+<ul class="dropdown-menu border-0 shadow-sm mt-2">
+<li><a class="dropdown-item active" href="index.html">Home 1</a></li>
+<li><a class="dropdown-item" href="home-2.html">Home 2</a></li>
+</ul>
+</li>
+<li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="pricing.html">Loyalty Program</a></li>
+<li class="nav-item"><a class="nav-link" href="blog.html">Weekly Deals</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
+<div class="d-xl-none mt-4">
+<div class="d-flex justify-content-center align-items-center pb-3 mb-3 border-bottom">
+<button aria-label="Toggle theme" class="btn btn-circle me-3 theme-toggle">
+<i class="bi bi-moon-stars-fill"></i>
+</button>
+<button aria-label="Toggle RTL" class="btn btn-circle ms-3 rtl-toggle">
+<span class="fw-bold" style="font-size: 0.7rem;">RTL</span>
+</button>
+</div>
+<a class="btn btn-outline-primary btn-nav w-100 mb-2" href="login.html">Sign In</a>
+<a class="btn btn-primary btn-nav w-100 mb-2" href="weeklyads.html">Weekly Ads</a>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="hero-section hero-home-1 text-center d-flex align-items-center" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/supermarket_620380f7.jpg'); background-size: cover; background-position: center; min-height: 100vh; padding-top: 80px;">
+<div class="container pt-5 pt-lg-0 mt-5 mt-lg-0">
+<div class="row justify-content-center">
+<div class="col-lg-10">
+<span class="badge bg-secondary text-dark px-3 py-2 rounded-pill mb-4">Fresh Savings Weekly</span>
+<h1 class="hero-title fw-800 mb-4 text-white">Supermarket Weekly Deals &amp; <br/><span class="text-secondary">Fresh Offers</span></h1>
+<p class="lead text-white mb-5 mx-auto" style="max-width: 800px;">Your one-stop shop for fresh produce, daily essentials, and unbeatable weekly discounts. Quality groceries at prices your family will love.</p>
+<div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+<a class="btn btn-primary btn-lg px-sm-5" href="#catalog" style="min-width: 240px;">Shop Weekly Deals</a>
+<a class="btn btn-outline-primary btn-lg px-sm-5" href="#booking" style="min-width: 240px;">View Store Flyer</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- product Catalog -->
+<section class="section-padding bg-light-subtle" id="catalog">
+<div class="container">
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-5">
+<div class="text-center text-md-start mb-3 mb-md-0">
+<h2 class="fw-bold display-6">This Week's Top Deals</h2>
+<p class="text-muted mb-0">Clip digital coupons and save instantly at checkout.</p>
+</div>
+<a class="btn btn-outline-primary rounded-pill px-4 fw-bold" href="services.html">View All Weekly Ads <i class="bi bi-arrow-right ms-2"></i></a>
+</div>
+<!-- Filter/Categories Nav -->
+<ul class="nav nav-pills justify-content-center justify-content-md-start mb-4 gap-2 pb-2" style="overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch;"><li class="nav-item"><a class="nav-link rounded-pill px-4 fw-bold active" data-bs-toggle="pill" href="#all-deals" role="tab">All Deals</a></li><li class="nav-item"><a class="nav-link rounded-pill px-4 fw-bold " data-bs-toggle="pill" href="#produce" role="tab">Fresh Produce</a></li><li class="nav-item"><a class="nav-link rounded-pill px-4 fw-bold " data-bs-toggle="pill" href="#meat" role="tab">Meat &amp; Seafood</a></li><li class="nav-item"><a class="nav-link rounded-pill px-4 fw-bold " data-bs-toggle="pill" href="#dairy" role="tab">Dairy</a></li><li class="nav-item"><a class="nav-link rounded-pill px-4 fw-bold " data-bs-toggle="pill" href="#pantry" role="tab">Pantry</a></li></ul>
+<!-- Product Grid -->
+<div class="tab-content mt-4"><div class="tab-pane fade show active" id="all-deals" role="tabpanel"><div class="row g-4 justify-content-center"><div class="col-xl-3 col-lg-4 col-sm-6">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-danger position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">-40% WITH CARD</span>
+<img alt="Organic Avocados" class="card-img-top rounded-top-4" src="images/Organic Hass Avocados.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Produce</div>
+<h5 class="fw-bold mb-1">Organic Hass Avocados</h5>
+<p class="text-muted small mb-3">Locally sourced, medium size.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$0.99</span>
+<span class="text-muted text-decoration-line-through mb-1">$1.69 /ea</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div><div class="col-xl-3 col-lg-4 col-sm-6">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-danger position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">BOGO FREE</span>
+<img alt="USDA Choice Steak" class="card-img-top rounded-top-4" src="images/USDA Choice Ribeye.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Meat</div>
+<h5 class="fw-bold mb-1">USDA Choice Ribeye</h5>
+<p class="text-muted small mb-3">Premium cut, bone-in steak.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$9.99</span>
+<span class="text-muted fw-semibold mb-1">/ lb</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div><div class="col-xl-3 col-lg-4 col-sm-6">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">LIMIT 2</span>
+<img alt="Farm Fresh Milk" class="card-img-top rounded-top-4" src="images/Farm Fresh Whole Milk.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Dairy</div>
+<h5 class="fw-bold mb-1">Farm Fresh Whole Milk</h5>
+<p class="text-muted small mb-3">1 Gallon, Vitamin D added.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$2.49</span>
+<span class="text-muted text-decoration-line-through mb-1">$3.99 /ea</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div><div class="col-xl-3 col-lg-4 col-sm-6 d-xl-block d-none">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-success position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">LOCAL</span>
+<img alt="Artisan Bread" class="card-img-top rounded-top-4" src="images/Artisan Sourdough Loaf.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Bakery</div>
+<h5 class="fw-bold mb-1">Artisan Sourdough Loaf</h5>
+<p class="text-muted small mb-3">Baked fresh daily in-store.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$3.99</span>
+<span class="text-muted text-decoration-line-through mb-1">$5.49 /ea</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div></div></div><div class="tab-pane fade" id="produce" role="tabpanel"><div class="row g-4 justify-content-center"><div class="col-xl-3 col-lg-4 col-sm-6">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-danger position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">-40% WITH CARD</span>
+<img alt="Organic Avocados" class="card-img-top rounded-top-4" src="images/Organic Hass Avocados.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Produce</div>
+<h5 class="fw-bold mb-1">Organic Hass Avocados</h5>
+<p class="text-muted small mb-3">Locally sourced, medium size.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$0.99</span>
+<span class="text-muted text-decoration-line-through mb-1">$1.69 /ea</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div></div></div><div class="tab-pane fade" id="meat" role="tabpanel"><div class="row g-4 justify-content-center"><div class="col-xl-3 col-lg-4 col-sm-6">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-danger position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">BOGO FREE</span>
+<img alt="USDA Choice Steak" class="card-img-top rounded-top-4" src="images/USDA Choice Ribeye.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Meat</div>
+<h5 class="fw-bold mb-1">USDA Choice Ribeye</h5>
+<p class="text-muted small mb-3">Premium cut, bone-in steak.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$9.99</span>
+<span class="text-muted fw-semibold mb-1">/ lb</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div></div></div><div class="tab-pane fade" id="dairy" role="tabpanel"><div class="row g-4 justify-content-center"><div class="col-xl-3 col-lg-4 col-sm-6">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">LIMIT 2</span>
+<img alt="Farm Fresh Milk" class="card-img-top rounded-top-4" src="images/Farm Fresh Whole Milk.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Dairy</div>
+<h5 class="fw-bold mb-1">Farm Fresh Whole Milk</h5>
+<p class="text-muted small mb-3">1 Gallon, Vitamin D added.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$2.49</span>
+<span class="text-muted text-decoration-line-through mb-1">$3.99 /ea</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div></div></div><div class="tab-pane fade" id="pantry" role="tabpanel"><div class="row g-4 justify-content-center"><div class="col-xl-3 col-lg-4 col-sm-6 d-xl-block d-none">
+<div class="card h-100 border border-secondary-subtle shadow-sm rounded-4 bg-body position-relative" style="transition: transform 0.3s ease;">
+<span class="badge bg-success position-absolute top-0 start-0 m-3 z-3 py-2 px-3 fw-bold rounded-pill">LOCAL</span>
+<img alt="Artisan Bread" class="card-img-top rounded-top-4" src="images/Artisan Sourdough Loaf.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="card-body p-4 d-flex flex-column">
+<div class="text-muted small mb-1 text-uppercase fw-semibold" style="letter-spacing: 1px;">Bakery</div>
+<h5 class="fw-bold mb-1">Artisan Sourdough Loaf</h5>
+<p class="text-muted small mb-3">Baked fresh daily in-store.</p>
+<div class="d-flex align-items-end gap-2 mb-4">
+<span class="fs-2 fw-bold text-danger" style="line-height: 1;">$3.99</span>
+<span class="text-muted text-decoration-line-through mb-1">$5.49 /ea</span>
+</div>
+<button class="btn btn-outline-primary w-100 mt-auto rounded-pill fw-bold"><i class="bi bi-scissors me-2"></i>Clip Coupon</button>
+</div>
+</div>
+</div></div></div></div>
+</div>
+</section>
+<!-- Custom Animations -->
+<style>
             @keyframes floatY {
                 0%, 100% { transform: translateY(0); }
                 50% { transform: translateY(-15px); }
@@ -224,272 +257,258 @@
                 border-radius: 50%;
             }
         </style>
-
-        <!-- Unique Section 1: Deal of the Day -->
-        <section class="section-padding position-relative overflow-hidden bg-primary text-white">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
-                        <div class="badge bg-danger px-3 py-2 rounded-pill mb-3 fs-6">Flash Sale - Today Only!</div>
-                        <h2 class="display-4 fw-bold mb-4">Stock Up & Save Big on Pantry Essentials</h2>
-                        <p class="lead mb-4 opacity-75">Don't miss out on our biggest one-day sale. Get premium quality products at unbeatable prices before they run out.</p>
-                        <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-4 mb-4">
-                            <div>
-                                <span class="fs-1 fw-bold text-warning">$4.99</span>
-                                <span class="text-decoration-line-through opacity-75 ms-2 fs-5">$9.99</span>
-                            </div>
-                            <div class="border-start border-white border-opacity-25 ps-4">
-                                <span class="d-block small text-uppercase tracking-wider opacity-75">Ends In</span>
-                                <span class="fs-4 fw-bold">08:45:22</span>
-                            </div>
-                        </div>
-                        <a href="#catalog" class="btn btn-light btn-lg text-primary fw-bold px-5 rounded-pill hover-zoom-card">Claim Deal Now</a>
-                    </div>
-                    <div class="col-lg-6 text-center">
-                        <img src="images/offerpic.jpg" alt="Deal of the Day" class="img-fluid rounded-4 shadow-lg border border-4 border-white anim-float" style="max-height: 400px; object-fit: cover;">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Unique Section 2: Fresh Department Spotlight -->
-        <section class="section-padding bg-white">
-            <div class="container">
-                <div class="row align-items-center g-5 flex-lg-row-reverse">
-                    <div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
-                        <h2 class="display-6 fw-bold mb-4">Farm Fresh to Your Family's Table</h2>
-                        <p class="text-muted lead mb-4">Discover our hand-picked selection of 100% organic produce. We partner directly with local farmers to guarantee the freshest seasonal fruits and vegetables every week.</p>
-                        <ul class="list-unstyled mb-5 d-inline-block text-start">
-                            <li class="d-flex align-items-center mb-3">
-                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
-                                <span class="fs-5 text-dark">Pesticide-free guarantee</span>
-                            </li>
-                            <li class="d-flex align-items-center mb-3">
-                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
-                                <span class="fs-5 text-dark">Harvested within 24 hours</span>
-                            </li>
-                            <li class="d-flex align-items-center">
-                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
-                                <span class="fs-5 text-dark">Support local agriculture</span>
-                            </li>
-                        </ul>
-                        <div>
-                            <a href="#catalog" class="btn btn-outline-success btn-lg px-5 rounded-pill fw-bold hover-zoom-card">Explore Organic Aisle</a>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="position-relative text-center">
-                            <div class="position-absolute top-0 start-0 bg-success text-white p-3 rounded-circle shadow-lg z-2 anim-pulse-badge" style="transform: translate(20%, -30%);">
-                                <span class="fw-bold fs-5">100%</span><br><small>Organic</small>
-                            </div>
-                            <img src="images/organic_produce.png" alt="Organic Produce" class="img-fluid rounded-5 shadow-lg hover-zoom-card" style="object-fit: cover; max-height: 450px; width: 100%;">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Unique Section 3: Chef's Weekly Recipe -->
-        <section class="section-padding bg-body-tertiary">
-            <div class="container text-center">
-                <span class="text-primary fw-bold text-uppercase tracking-wider">Weekly Meal Inspiration</span>
-                <h2 class="display-6 fw-bold mb-3 mt-2">Chef's Featured Recipe</h2>
-                <p class="text-muted lead mx-auto mb-5" style="max-width: 600px;">Cook a delicious, restaurant-quality meal at home for under $15 using this week's special offers!</p>
-                
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="card border-0 shadow-lg rounded-4 overflow-hidden text-start hover-zoom-card">
-                            <div class="row g-0">
-                                <div class="col-md-5">
-                                    <img src="images/recipe_pasta.png" alt="Creamy Garlic Pasta" class="img-fluid h-100 w-100" style="object-fit: cover; min-height: 300px;">
-                                </div>
-                                <div class="col-md-7 d-flex flex-column p-5 bg-white">
-                                    <div class="d-flex align-items-center gap-3 mb-3">
-                                        <span class="badge bg-primary rounded-pill px-3 py-2"><i class="bi bi-clock me-1"></i> 20 Mins</span>
-                                        <span class="badge bg-secondary rounded-pill px-3 py-2"><i class="bi bi-people me-1"></i> Serves 4</span>
-                                    </div>
-                                    <h3 class="fw-bold mb-3">Creamy Garlic Parmesan Pasta</h3>
-                                    <p class="text-muted mb-4">A simple yet rich and comforting pasta dish that the whole family will love. All ingredients are currently on sale!</p>
-                                    
-                                    <h6 class="fw-bold mb-3">Ingredients on Sale:</h6>
-                                    <div class="d-flex flex-wrap gap-2 mb-4">
-                                        <span class="bg-light px-3 py-1 rounded border text-dark fs-6"><i class="bi bi-tag-fill text-danger me-1"></i> Artisanal Pasta (-20%)</span>
-                                        <span class="bg-light px-3 py-1 rounded border text-dark fs-6"><i class="bi bi-tag-fill text-danger me-1"></i> Heavy Cream (BOGO)</span>
-                                        <span class="bg-light px-3 py-1 rounded border text-dark fs-6"><i class="bi bi-tag-fill text-danger me-1"></i> Parmesan Wedge ($3.99)</span>
-                                    </div>
-                                    
-                                    <div class="mt-auto">
-                                        <button class="btn btn-primary px-4 py-2 rounded-pill fw-bold"><i class="bi bi-cart-plus me-2"></i>Add All Ingredients to Cart</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- New Section 2: family Add-Ons (Dark Background Grid & Hover Scale Animation) -->
-        <section class="section-padding bg-dark text-white">
-            <div class="container">
-                <div class="row g-5 align-items-center">
-                    <div class="col-lg-5 pe-lg-5 text-center text-lg-start">
-                        <h2 class="fw-bold display-6 mb-4">Maximize Your Savings</h2>
-                        <p class="text-white-50 lead mb-5">Join our loyalty program to unlock exclusive discounts, earn points on every purchase, and receive personalized weekly offers.</p>
-                        <a href="services.html" class="btn btn-outline-light btn-lg px-4 rounded-pill">Join Rewards Program</a>
-                    </div>
-                    <div class="col-lg-7">
-                        <div class="row g-4">
-                            <div class="col-md-6">
-                                <!-- Hover Zoom Animation -->
-                                <div class="bg-secondary rounded-4 overflow-hidden h-100 hover-zoom-card">
-                                    <img src="images/Digital Coupons.jpg" alt="Digital Coupons" class="img-fluid w-100" style="height: 200px; object-fit: cover;">
-                                    <div class="p-4 bg-white text-dark h-100">
-                                        <h5 class="fw-bold mb-2">Digital Coupons</h5>
-                                        <p class="text-muted small mb-0">Clip digital coupons right from your phone and apply them instantly at checkout.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <!-- Hover Zoom Animation -->
-                                <div class="bg-secondary rounded-4 overflow-hidden h-100 hover-zoom-card">
-                                    <img src="images/Reward Points.jpg" alt="Reward Points" class="img-fluid w-100 bg-white" style="height: 200px; object-fit: contain; padding: 1rem;">
-                                    <div class="p-4 bg-white text-dark h-100">
-                                        <h5 class="fw-bold mb-2">Reward Points</h5>
-                                        <p class="text-muted small mb-0">Earn points for every dollar spent and redeem them for free groceries and discounts.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-
-        <!-- Store Timings & Branch Locator -->
-        <section class="section-padding bg-body-tertiary">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="p-5 bg-white rounded-4 shadow-sm border text-center">
-                            <h2 class="fw-bold mb-3">Store Locations & Timings</h2>
-                            <p class="lead text-primary fw-semibold mb-2">Open Daily: 7:00 AM - 10:00 PM</p>
-                            <p class="text-muted mb-5">Visit us at any of our convenient neighborhood locations to find fresh weekly deals.</p>
-                            
-                            <div class="row g-4">
-                                <div class="col-md-6">
-                                    <div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
-                                        <div class="d-flex align-items-center mb-2">
-                                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
-                                            <h5 class="fw-bold mb-0">Downtown Market</h5>
-                                        </div>
-                                        <p class="text-muted small mb-0 ms-5">123 Main St, City Center</p>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
-                                        <div class="d-flex align-items-center mb-2">
-                                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
-                                            <h5 class="fw-bold mb-0">Northside Plaza</h5>
-                                        </div>
-                                        <p class="text-muted small mb-0 ms-5">456 North Ave, Uptown</p>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
-                                        <div class="d-flex align-items-center mb-2">
-                                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
-                                            <h5 class="fw-bold mb-0">East Avenue</h5>
-                                        </div>
-                                        <p class="text-muted small mb-0 ms-5">789 East Blvd, Suburbia</p>
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
-                                        <div class="d-flex align-items-center mb-2">
-                                            <i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
-                                            <h5 class="fw-bold mb-0">West County Mall</h5>
-                                        </div>
-                                        <p class="text-muted small mb-0 ms-5">101 West Highway, Shopping Dist</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-4">
-                    <a class="navbar-brand d-flex align-items-center mb-3 text-white" href="#">
-                        <i class="bi bi-cart-check-fill me-2"></i>
-                        <span>FreshMart</span>
-                    </a>
-                    <p class="text-secondary">Providing the freshest groceries, highest quality products, and unbeatable weekly deals for your family.</p>
-                    <div class="d-flex gap-3 fs-5 mt-4">
-                        <a href="#"><i class="bi bi-facebook"></i></a>
-                        <a href="#"><i class="bi bi-instagram"></i></a>
-                        <a href="#"><i class="bi bi-twitter-x"></i></a>
-                        <a href="#"><i class="bi bi-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="col-6 col-lg-2">
-                    <h6 class="text-white fw-bold mb-4">Company</h6>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="about.html">About Us</a></li>
-                        <li class="mb-2"><a href="services.html">Services</a></li>
-                        <li class="mb-2"><a href="blog.html">Weekly Deals</a></li>
-                        <li class="mb-2"><a href="pricing.html">Loyalty Program</a></li>
-                    </ul>
-                </div>
-                <div class="col-6 col-lg-2">
-                    <h6 class="text-white fw-bold mb-4">Support</h6>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="contact.html">Contact</a></li>
-                        <li class="mb-2"><a href="#">FAQs</a></li>
-                        <li class="mb-2"><a href="#">Weekly Ads</a></li>
-                        <li class="mb-2"><a href="#">Privacy Policy</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-4">
-                    <h6 class="text-white fw-bold mb-4">Newsletter</h6>
-                    <p class="text-secondary">Subscribe for weekly flyers and exclusive digital coupons.</p>
-                    <form class="d-flex gap-2">
-                        <input type="email" class="form-control bg-transparent border-secondary text-white" placeholder="Email address">
-                        <button class="btn btn-primary" type="submit">Join</button>
-                    </form>
-                </div>
-            </div>
-            <hr class="my-5 border-secondary">
-            <div class="row align-items-center">
-                <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0 text-secondary">&copy; 2026 FreshMart Supermarket. All rights reserved.</p>
-                </div>
-                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
-                    <ul class="list-inline mb-0">
-                        <li class="list-inline-item"><a href="#">Terms</a></li>
-                        <li class="list-inline-item ms-3"><a href="#">Cookies</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Back to Top -->
-    <button id="backToTop" class="btn" title="Go to top">
-        <i class="bi bi-arrow-up"></i>
-    </button>
-
-    <!-- Bootstrap Bundle with Popper -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JS -->
-    <script src="assets/js/main.js"></script>
+<!-- Unique Section 1: Deal of the Day -->
+<section class="section-padding position-relative overflow-hidden bg-primary text-white">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+<div class="badge bg-danger px-3 py-2 rounded-pill mb-3 fs-6">Flash Sale - Today Only!</div>
+<h2 class="display-4 fw-bold mb-4">Stock Up &amp; Save Big on Pantry Essentials</h2>
+<p class="lead mb-4 opacity-75">Don't miss out on our biggest one-day sale. Get premium quality products at unbeatable prices before they run out.</p>
+<div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-4 mb-4">
+<div>
+<span class="fs-1 fw-bold text-warning">$4.99</span>
+<span class="text-decoration-line-through opacity-75 ms-2 fs-5">$9.99</span>
+</div>
+<div class="border-start border-white border-opacity-25 ps-4">
+<span class="d-block small text-uppercase tracking-wider opacity-75">Ends In</span>
+<span class="fs-4 fw-bold">08:45:22</span>
+</div>
+</div>
+<a class="btn btn-light btn-lg text-primary fw-bold px-5 rounded-pill hover-zoom-card" href="#catalog">Claim Deal Now</a>
+</div>
+<div class="col-lg-6 text-center">
+<img alt="Deal of the Day" class="img-fluid rounded-4 shadow-lg border border-4 border-white anim-float" src="images/offerpic.jpg" style="max-height: 400px; object-fit: cover;"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Unique Section 2: Fresh Department Spotlight -->
+<section class="section-padding bg-white">
+<div class="container">
+<div class="row align-items-center g-5 flex-lg-row-reverse">
+<div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+<h2 class="display-6 fw-bold mb-4">Farm Fresh to Your Family's Table</h2>
+<p class="text-muted lead mb-4">Discover our hand-picked selection of 100% organic produce. We partner directly with local farmers to guarantee the freshest seasonal fruits and vegetables every week.</p>
+<ul class="list-unstyled mb-5 d-inline-block text-start">
+<li class="d-flex align-items-center mb-3">
+<i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+<span class="fs-5 text-dark">Pesticide-free guarantee</span>
+</li>
+<li class="d-flex align-items-center mb-3">
+<i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+<span class="fs-5 text-dark">Harvested within 24 hours</span>
+</li>
+<li class="d-flex align-items-center">
+<i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+<span class="fs-5 text-dark">Support local agriculture</span>
+</li>
+</ul>
+<div>
+<a class="btn btn-outline-success btn-lg px-5 rounded-pill fw-bold hover-zoom-card" href="#catalog">Explore Organic Aisle</a>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="position-relative text-center">
+<div class="position-absolute top-0 start-0 bg-success text-white p-3 rounded-circle shadow-lg z-2 anim-pulse-badge" style="transform: translate(20%, -30%);">
+<span class="fw-bold fs-5">100%</span><br/><small>Organic</small>
+</div>
+<img alt="Organic Produce" class="img-fluid rounded-5 shadow-lg hover-zoom-card" src="images/organic_produce.png" style="object-fit: cover; max-height: 450px; width: 100%;"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Unique Section 3: Chef's Weekly Recipe -->
+<section class="section-padding bg-light">
+<div class="container text-center">
+<span class="text-primary fw-bold text-uppercase tracking-wider">Weekly Meal Inspiration</span>
+<h2 class="display-6 fw-bold mb-3 mt-2">Chef's Featured Recipe</h2>
+<p class="text-muted lead mx-auto mb-5" style="max-width: 600px;">Cook a delicious, restaurant-quality meal at home for under $15 using this week's special offers!</p>
+<div class="row justify-content-center">
+<div class="col-lg-10">
+<div class="card border-0 shadow-lg rounded-4 overflow-hidden text-start hover-zoom-card">
+<div class="row g-0">
+<div class="col-md-5">
+<img alt="Creamy Garlic Pasta" class="img-fluid h-100 w-100" src="images/recipe_pasta.png" style="object-fit: cover; min-height: 300px;"/>
+</div>
+<div class="col-md-7 d-flex flex-column p-5 bg-white">
+<div class="d-flex align-items-center gap-3 mb-3">
+<span class="badge bg-primary rounded-pill px-3 py-2"><i class="bi bi-clock me-1"></i> 20 Mins</span>
+<span class="badge bg-secondary rounded-pill px-3 py-2"><i class="bi bi-people me-1"></i> Serves 4</span>
+</div>
+<h3 class="fw-bold mb-3">Creamy Garlic Parmesan Pasta</h3>
+<p class="text-muted mb-4">A simple yet rich and comforting pasta dish that the whole family will love. All ingredients are currently on sale!</p>
+<h6 class="fw-bold mb-3">Ingredients on Sale:</h6>
+<div class="d-flex flex-wrap gap-2 mb-4">
+<span class="bg-light px-3 py-1 rounded border text-dark fs-6"><i class="bi bi-tag-fill text-danger me-1"></i> Artisanal Pasta (-20%)</span>
+<span class="bg-light px-3 py-1 rounded border text-dark fs-6"><i class="bi bi-tag-fill text-danger me-1"></i> Heavy Cream (BOGO)</span>
+<span class="bg-light px-3 py-1 rounded border text-dark fs-6"><i class="bi bi-tag-fill text-danger me-1"></i> Parmesan Wedge ($3.99)</span>
+</div>
+<div class="mt-auto">
+<button class="btn btn-primary px-4 py-2 rounded-pill fw-bold"><i class="bi bi-cart-plus me-2"></i>Add All Ingredients to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- New Section 2: family Add-Ons (Dark Background Grid & Hover Scale Animation) -->
+<section class="section-padding bg-dark text-white">
+<div class="container">
+<div class="row g-5 align-items-center">
+<div class="col-lg-5 pe-lg-5 text-center text-lg-start">
+<h2 class="fw-bold display-6 mb-4">Maximize Your Savings</h2>
+<p class="text-white-50 lead mb-5">Join our loyalty program to unlock exclusive discounts, earn points on every purchase, and receive personalized weekly offers.</p>
+<a class="btn btn-outline-light btn-lg px-4 rounded-pill" href="services.html">Join Rewards Program</a>
+</div>
+<div class="col-lg-7">
+<div class="row g-4">
+<div class="col-md-6">
+<!-- Hover Zoom Animation -->
+<div class="bg-secondary rounded-4 overflow-hidden h-100 hover-zoom-card">
+<img alt="Digital Coupons" class="img-fluid w-100" src="images/Digital Coupons.jpg" style="height: 200px; object-fit: cover;"/>
+<div class="p-4 bg-white text-dark h-100">
+<h5 class="fw-bold mb-2">Digital Coupons</h5>
+<p class="text-muted small mb-0">Clip digital coupons right from your phone and apply them instantly at checkout.</p>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<!-- Hover Zoom Animation -->
+<div class="bg-secondary rounded-4 overflow-hidden h-100 hover-zoom-card">
+<img alt="Reward Points" class="img-fluid w-100 bg-white" src="images/Reward Points.jpg" style="height: 200px; object-fit: contain; padding: 1rem;"/>
+<div class="p-4 bg-white text-dark h-100">
+<h5 class="fw-bold mb-2">Reward Points</h5>
+<p class="text-muted small mb-0">Earn points for every dollar spent and redeem them for free groceries and discounts.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Store Timings & Branch Locator -->
+<section class="section-padding bg-light">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-lg-10">
+<div class="p-5 bg-white rounded-4 shadow-sm border text-center">
+<h2 class="fw-bold mb-3">Store Locations &amp; Timings</h2>
+<p class="lead text-primary fw-semibold mb-2">Open Daily: 7:00 AM - 10:00 PM</p>
+<p class="text-muted mb-5">Visit us at any of our convenient neighborhood locations to find fresh weekly deals.</p>
+<div class="row g-4">
+<div class="col-md-6">
+<div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
+<div class="d-flex align-items-center mb-2">
+<i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
+<h5 class="fw-bold mb-0">Downtown Market</h5>
+</div>
+<p class="text-muted small mb-0 ms-5">123 Main St, City Center</p>
+</div>
+</div>
+<div class="col-md-6">
+<div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
+<div class="d-flex align-items-center mb-2">
+<i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
+<h5 class="fw-bold mb-0">Northside Plaza</h5>
+</div>
+<p class="text-muted small mb-0 ms-5">456 North Ave, Uptown</p>
+</div>
+</div>
+<div class="col-md-6">
+<div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
+<div class="d-flex align-items-center mb-2">
+<i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
+<h5 class="fw-bold mb-0">East Avenue</h5>
+</div>
+<p class="text-muted small mb-0 ms-5">789 East Blvd, Suburbia</p>
+</div>
+</div>
+<div class="col-md-6">
+<div class="p-4 bg-light border rounded-3 text-dark text-start h-100 hover-zoom-card">
+<div class="d-flex align-items-center mb-2">
+<i class="bi bi-geo-alt-fill text-primary fs-4 me-3"></i>
+<h5 class="fw-bold mb-0">West County Mall</h5>
+</div>
+<p class="text-muted small mb-0 ms-5">101 West Highway, Shopping Dist</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="footer">
+<div class="container">
+<div class="row g-5">
+<div class="col-lg-4">
+<a class="navbar-brand d-flex align-items-center mb-3 text-white" href="#">
+<i class="bi bi-cart-check-fill me-2"></i>
+<span>FreshMart</span>
+</a>
+<p class="text-secondary">Providing the freshest groceries, highest quality products, and unbeatable weekly deals for your family.</p>
+<div class="d-flex gap-3 fs-5 mt-4">
+<a href="#"><i class="bi bi-facebook"></i></a>
+<a href="#"><i class="bi bi-instagram"></i></a>
+<a href="#"><i class="bi bi-twitter-x"></i></a>
+<a href="#"><i class="bi bi-youtube"></i></a>
+</div>
+</div>
+<div class="col-6 col-lg-2">
+<h6 class="text-white fw-bold mb-4">Company</h6>
+<ul class="list-unstyled">
+<li class="mb-2"><a href="about.html">About Us</a></li>
+<li class="mb-2"><a href="services.html">Services</a></li>
+<li class="mb-2"><a href="blog.html">Weekly Deals</a></li>
+<li class="mb-2"><a href="pricing.html">Loyalty Program</a></li>
+</ul>
+</div>
+<div class="col-6 col-lg-2">
+<h6 class="text-white fw-bold mb-4">Support</h6>
+<ul class="list-unstyled">
+<li class="mb-2"><a href="contact.html">Contact</a></li>
+<li class="mb-2"><a href="#">FAQs</a></li>
+<li class="mb-2"><a href="#">Weekly Ads</a></li>
+<li class="mb-2"><a href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="col-lg-4">
+<h6 class="text-white fw-bold mb-4">Newsletter</h6>
+<p class="text-secondary">Subscribe for weekly flyers and exclusive digital coupons.</p>
+<form class="d-flex gap-2">
+<input class="form-control bg-transparent border-secondary text-white" placeholder="Email address" type="email"/>
+<button class="btn btn-primary" type="submit">Join</button>
+</form>
+</div>
+</div>
+<hr class="my-5 border-secondary"/>
+<div class="row align-items-center">
+<div class="col-md-6 text-center text-md-start">
+<p class="mb-0 text-secondary">© 2026 FreshMart Supermarket. All rights reserved.</p>
+</div>
+<div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+<ul class="list-inline mb-0">
+<li class="list-inline-item"><a href="#">Terms</a></li>
+<li class="list-inline-item ms-3"><a href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+<!-- Back to Top -->
+<button class="btn" id="backToTop" title="Go to top">
+<i class="bi bi-arrow-up"></i>
+</button>
+<!-- Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="assets/js/main.js"></script>
 </body>
 </html>
